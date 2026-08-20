@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ignacio Tomás Vildozo | Portfolio</title>
+  <meta name="description" content="Portfolio personal de Ignacio Tomás Vildozo, Técnico en Computación y estudiante de Ingeniería en Ciencia de Datos.">
+
+  <!-- Aplica el tema guardado ANTES de pintar la página, para evitar el parpadeo -->
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      var savedLang = localStorage.getItem('portfolio-lang') || 'es';
+      document.documentElement.setAttribute('lang', savedLang);
+    })();
+  </script>
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVBAR ============ -->
+  <header id="header">
+    <nav id="navbar">
+      <div class="nav-logo">
+        <a href="#inicio">Ignacio Vildozo</a>
+      </div>
+
+      <div class="nav-controls">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#certificaciones">Certificaciones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar a modo claro">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch to English">
+          <span id="lang-text">EN</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ INICIO ============ -->
+    <section id="inicio">
+      <span class="section-label">// portfolio.ignacio</span>
+      <h1>Ignacio Tomás Vildozo</h1>
+      <p class="subtitle">Técnico en Computación | Estudiante de Ingeniería en Ciencia de Datos</p>
+      <p class="intro">
+        <svg class="icon-pin" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        Buenos Aires, Argentina
+      </p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Contactarme</a>
+        <a href="#sobre-mi" class="btn-secondary">Conocerme</a>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi">
+      <span class="section-label">// sobre-mi</span>
+      <h2>Sobre mí</h2>
+      <p>
+        Soy Técnico en Programación, egresado de la Escuela Técnica N.º 35
+        "Ing. Eduardo Latzina", y actualmente curso el primer año de
+        Ingeniería en Ciencia de Datos en la Universidad de Palermo. Me
+        interesa la tecnología por lo que permite construir: soluciones
+        concretas para problemas reales, no solo código por el código.
+      </p>
+      <p>
+        Aprendo rápido y me adapto sin drama a herramientas o entornos
+        nuevos. Me gusta trabajar en equipo, me hago cargo de lo que asumo
+        y prefiero tomar la iniciativa antes que esperar que me digan qué
+        hacer. Todavía tengo mucho por aprender, y esa parte también me
+        gusta.
+      </p>
+      <p>
+        Estoy buscando mi primera oportunidad formal en el área tech:
+        pasantías, posiciones junior, proyectos freelance o alguna
+        colaboración donde pueda sumar y seguir creciendo.
+      </p>
+    </section>
+
+    <!-- ============ HABILIDADES ============ -->
+    <section id="habilidades">
+      <span class="section-label">// Habilidades</span>
+      <h2>Stack técnico</h2>
+
+      <div class="skills-grid">
+        <div class="skills-card">
+          <h3>Frontend</h3>
+          <div class="skills-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skills-card">
+          <h3>Backend</h3>
+          <div class="skills-tags">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">Python</span>
+          </div>
+        </div>
+
+        <div class="skills-card">
+          <h3>Sistemas y Redes</h3>
+          <div class="skills-tags">
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Windows Server</span>
+            <span class="skill-tag">DNS</span>
+            <span class="skill-tag">VMs</span>
+            <span class="skill-tag">VLANs</span>
+            <span class="skill-tag">Switches</span>
+          </div>
+        </div>
+
+        <div class="skills-card skills-card--wide">
+          <h3>Conceptos</h3>
+          <div class="skills-tags">
+            <span class="skill-tag">POO</span>
+            <span class="skill-tag">Modelado ER</span>
+            <span class="skill-tag">Responsive Design</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Control de versiones</span>
+            <span class="skill-tag">APIs REST</span>
+            <span class="skill-tag">Algoritmos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICACIONES ============ -->
+    <section id="certificaciones">
+      <span class="section-label">// certificaciones</span>
+      <h2>Certificaciones</h2>
+      <div class="cards-grid">
+
+        <article class="card cert-card">
+          <h3>Certificación - Responsive Web Design </h3>
+          <p class="cert-institution">freeCodeCamp</p>
+          <p class="cert-date">Mayo 2025</p>
+          <button
+            type="button"
+            class="btn-secondary cert-trigger"
+            data-description="Certificado de finalización del curso Responsive Web Design dictado por freeCodeCamp. Formación en diseño web responsivo y tecnologías modernas."
+          >Ver más</button>
+        </article>
+
+        <article class="card cert-card">
+          <h3>Certificación - Desarrollo Web 2 </h3>
+          <p class="cert-institution">Aprendé Programando</p>
+          <p class="cert-date">Julio 2024</p>
+          <button
+            type="button"
+            class="btn-secondary cert-trigger"
+            data-description="Certificado de finalización del curso Desarrollo Web 2 dictado por Aprendé Programando. Formación en HTML, CSS y desarrollo web."
+          >Ver más</button>
+        </article>
+
+        <article class="card cert-card">
+          <h3>Certificación - Desarrollo con Python</h3>
+          <p class="cert-institution">Aprendé Programando</p>
+          <p class="cert-date">Diciembre 2023</p>
+          <button
+            type="button"
+            class="btn-secondary cert-trigger"
+            data-description="Certificado de finalización del curso Desarrollo con Python dictado por Aprendé Programando. Formación en programación, lógica y desarrollo de software."
+          >Ver más</button>
+        </article>
+
+      </div>
+
+      <h2 class="subsection-title">Formaciones</h2>
+      <div class="cards-grid">
+
+        <article class="card cert-card">
+          <h3>Ingeniería en Ciencia de Datos</h3>
+          <p class="cert-institution">Universidad de Palermo</p>
+          <p class="cert-date">2026 - En curso</p>
+          <button
+            type="button"
+            class="btn-secondary cert-trigger"
+            data-description="Carrera de grado en curso, con formación en programación, análisis de datos, bases de datos, matemática, algoritmos e inteligencia artificial, en la Universidad de Palermo."
+          >Ver más</button>
+        </article>
+
+        <article class="card cert-card">
+          <h3>Técnico en Programación</h3>
+          <p class="cert-institution">Escuela Técnica N.º 35 "Ing. Eduardo Latzina"</p>
+          <p class="cert-date">2020 - 2025</p>
+          <button
+            type="button"
+            class="btn-secondary cert-trigger"
+            data-description="Título técnico de nivel secundario orientado a programación, con formación en lógica de programación, desarrollo de software y fundamentos de sistemas."
+          >Ver más</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto">
+      <span class="section-label">// contacto</span>
+      <h2>Hablemos</h2>
+      <p>
+        Estoy buscando oportunidades para aplicar lo que estudio en Ciencia
+        de Datos —análisis, visualización y modelos— y también puedo
+        ayudarte a construir tu sitio web. Si tenés algo en mente,
+        escribime.
+      </p>
+
+      <div class="contact-links">
+        <a
+          href="mailto:nachotv.25@gmail.com"
+          class="contact-card"
+          id="email-card"
+          data-email="nachotv.25@gmail.com"
+        >
+          <span class="contact-icon" aria-hidden="true">✉</span>
+          <span class="contact-text">nachotv.25@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ignacio-tom%C3%A1s-vildozo-35ba9a312/" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon" aria-hidden="true">in</span>
+          <span class="contact-text">linkedin.com/in/ignacio-tomás-vildozo</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="footer">
+    <p>&copy; 2026 Ignacio Tomás Vildozo. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- ============ MODAL CERTIFICACIONES ============ -->
+  <div id="cert-modal" class="modal" aria-hidden="true">
+    <div class="modal-overlay" data-modal-close></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" aria-label="Cerrar" data-modal-close>&times;</button>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p class="modal-institution"></p>
+      <p class="modal-date"></p>
+      <p class="modal-description"></p>
+    </div>
+  </div>
+
+  <!-- ============ TOAST DE CONFIRMACIÓN ============ -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
